@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Compliance Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-inner">
+    <img src="assets/Logo.png" class="logo" alt="Logo">
+
+    <nav class="nav-links">
+      <a class="active">Home</a>
+      <a>About Us</a>
+      <a>Our Services</a>
+      <a>Pricing</a>
+      <a>FAQ</a>
+      <a>Contact</a>
+    </nav>
+
+    <a class="contact-btn">
+      <img src="assets/Contact-icon.png" alt="">
+      Contact Us
+    </a>
+    <button class="menu-btn" id="menuBtn">
+  <img src="assets/Menu.png" alt="Menu">
+</button>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+<div class="mobile-menu" id="mobileMenu">
+  <div class="mobile-top">
+    <img src="assets/Logo.png" class="mobile-logo" alt="Logo">
+    <button class="close-btn" id="closeBtn">×</button>
+  </div>
+
+  <a class="active"><img src="assets/Home.png"> Home</a>
+  <a><img src="assets/AboutUs.png"> About Us</a>
+  <a><img src="assets/Our Services.png"> Our Services</a>
+  <a><img src="assets/Pricing.png"> Pricing</a>
+  <a><img src="assets/FAQ.png"> FAQ</a>
+  <a><img src="assets/Contact.png"> Contact</a>
+
+  <button class="mobile-contact">Contact Us</button>
+</div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-left">
+      <h1>
+        Simplifying<br>
+        <span>Compliance</span> For<br>
+        Research Analysts
+      </h1>
+
+      <p>
+        Stay Focused On Your Insights—We’ll Handle The Compliance. Our Expert
+        Solutions Ensure Your Research Practices Meet Every Regulatory
+        Requirement With Confidence And Ease
+      </p>
+
+      <ul>
+        <li><img src="assets/check-sign.png">End-To-End Compliance Support</li>
+        <li><img src="assets/check-sign.png">Regulatory Filings Made Simple</li>
+        <li><img src="assets/check-sign.png">Tailored Solutions For Independent Analysts & Firms</li>
+      </ul>
+
+      <div class="hero-buttons">
+        <button>Get Started</button>
+        <button class="outline">Book A Consultation</button>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <img src="assets/Banner Image.png" class="hero-img" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="container why-grid">
+    <div class="why-left">
+      <h2>
+        Why <span>Compliance Matters</span><br>
+        For Research Analysts
+      </h2>
+
+   <img src="assets/Vector2.png" class="curve-arrow" alt="">
+      <img src="assets/Section2-Image.png" class="why-img" alt="">
+    </div>
+
+    <div class="why-right">
+      <p class="why-text">
+        In Today’s Regulatory Environment, Even A Small Oversight Can Lead To
+        Penalties, Reputational Risks, And Loss Of Client Trust. We Help Research
+        Analysts And Firms Navigate Complex Compliance Requirements So They
+        Can Focus On Delivering High-Quality Research Without Worry.
+      </p>
+
+      <div class="card">
+        <img src="assets/Regulatory Clarity.png">
+        <div>
+          <h3>Regulatory Clarity</h3>
+          <p>We Decode Complex Compliance Rules Into Simple, Actionable Steps.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/Hassle-Free Filings Clarity.png">
+        <div>
+          <h3>Hassle-Free Filings Clarity</h3>
+          <p>From Registration To Ongoing Reporting—We Manage It End-To-End.</p>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="assets/Risk Protection.png">
+        <div>
+          <h3>Risk Protection</h3>
+          <p>Stay Ahead Of Audits, Inspections, And Compliance Gaps With Proactive Support.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <img src="assets/Vector1.png" class="bottom-vector" alt="">
+</section>
+
+</body>
+<script>
+  const menuBtn = document.getElementById("menuBtn");
+  const closeBtn = document.getElementById("closeBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  const mobileOverlay = document.getElementById("mobileOverlay");
+
+  menuBtn.onclick = () => {
+    mobileMenu.classList.add("open");
+    mobileOverlay.classList.add("open");
+  };
+
+  closeBtn.onclick = () => {
+    mobileMenu.classList.remove("open");
+    mobileOverlay.classList.remove("open");
+  };
+
+  mobileOverlay.onclick = () => {
+    mobileMenu.classList.remove("open");
+    mobileOverlay.classList.remove("open");
+  };
+</script>
+</html> 
